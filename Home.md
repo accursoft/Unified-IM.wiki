@@ -1,6 +1,6 @@
-### [Class Diagram](unified-im.svg)
+### Class Diagram
 
-[[unified-im.svg|Class Diagram]]
+[[[unified-im.svg|Class Diagram]]](unified-im.svg)
 
 Events have been modelled as `<<event>>` attributes for clarity, and only the type argument of [`EventHandler<EventArgs<T>>`](../blob/master/Unified%20IM/EventArgs.cs) is shown.
 
